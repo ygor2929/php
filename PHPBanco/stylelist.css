@@ -1,95 +1,93 @@
-bory{
+body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: brown;
+    background-color: rgb(143, 220, 255);
     display: flex;
     justify-content: center;
-    padding: 50px;
+    padding-top: 50px;
 }
 
-.container{
-    background-color: #fff;
+.container {
+    background: rgb(155, 253, 248);
     padding: 30px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     width: 100%;
     max-width: 500px;
     text-align: center;
 }
 
-h1,h2{
-    color: #4ef9ff;
+h1,
+h2 {
+    color: #000000;
 }
 
-form{
+form {
     text-align: left;
 }
 
-label{
+label {
     display: block;
     margin-bottom: 5px;
     font-weight: bold;
-    color: #333;
+    color: #555;
 }
 
-input{
+input {
     width: 100%;
     padding: 10px;
     margin-bottom: 20px;
-    border: 1px solid #ddd;
+    border: 1px solid #033575;
     border-radius: 5px;
     box-sizing: border-box;
 }
 
 button {
- width: 100%;
- font-size: 17px;
- padding: 10px;
- border: transparent;
- box-shadow: 2px 2px 4px rgba(0,0,0,0.4);
- background: dodgerblue;
- color: white;
- border-radius: 20px;
- cursor: pointer;
+    width: 100%;
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
 }
 
 button:hover {
- background: rgb(2,0,36);
- background: linear-gradient(90deg, rgba(30,144,255,1) 0%, rgba(0,212,255,1) 100%);
+    background: #218838;
 }
 
-button:active {
- transform: translate(0em, 0.2em);
-}
-
-/* Estilo para lista  */
-table{
+/* Estilo para a Tabela e Links */
+table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
 }
 
-th, td{
-    border-bottom: 1px solid #eee;
+th,
+td {
+    border-bottom: 1px solid #000000;
     padding: 12px;
     text-align: left;
 }
 
-th{
-    background-color: #67b9fc;
-    color: #000000;
+th {
+    width: 100%;
+    background-color: rgb(155, 253, 248);
+    color: #333;
 }
 
-.btn-voltar{
+.btn-voltar {
     display: inline-block;
     margin-top: 20px;
     text-decoration: none;
-    color: aqua;
+    color: #007bff;
     font-weight: bold;
 }
 
 .btn-excluir {
     background-color: #dc3545;
-    color: aquamarine;
+    color: rgb(0, 0, 0);
     padding: 5px 10px;
     text-decoration: none;
     border-radius: 4px;
@@ -97,7 +95,15 @@ th{
 }
 
 .btn-excluir:hover {
-    background-color: #fff;
+    background-color: #c82333;
 }
 
-
+.btn-editar {
+    background-color: #ffc107;
+    color: #212529;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-right: 5px;
+}
